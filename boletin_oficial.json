@@ -14,5 +14,13 @@
     "detalle": "👍 Documento revisado completamente sin novedades bajo los parámetros establecidos.",
     "resumen": "Sin novedades en: Menciones de jurisdicción, programas, designaciones u organigramas provinciales.",
     "linkPdf": "https://boletinoficial.gba.gob.ar/secciones/14567/ver"
+  },
+  {
+    "fecha": "18/12/2026",
+    "hora": "16:28:21",
+    "boletin": "Boletín Provincia BA",
+    "detalle": "Error crítico: La llamada de la API a drive.files.create falló con el error: Bad Request",
+    "resumen": "-",
+    "linkPdf": "https://boletinoficial.gba.gob.ar/secciones/14574/ver"
   }
 ]
